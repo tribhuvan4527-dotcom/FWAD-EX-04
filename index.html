@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Timetable</title>
+    <style>
+        /* colors: dark blue and light yellow */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef3fb;
+            text-align: center;
+        }
+
+        h1 {
+            color: #1f3b73;
+        }
+
+        table {
+            margin: auto;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th, td {
+            border: 2px solid #1f3b73;
+            padding: 14px 18px;
+        }
+
+        th {
+            background-color: #1f3b73;
+            color: white;
+        }
+
+        td.day {
+            background-color: #dbe6f8;
+            font-weight: bold;
+        }
+
+        td.lunch {
+            background-color: #ffe89a;
+            font-weight: bold;
+        }
+
+        tr:hover td {
+            background-color: #f6f9ff;
+        }
+
+        td.lunch:hover, tr:hover td.lunch {
+            background-color: #ffe89a;
+        }
+
+        p {
+            color: #333333;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>SLOT TIMETABLE</h1>
+
+    <table>
+        <tr>
+            <th>Day</th>
+            <th>9.00-9.30</th>
+            <th>9.45-11.15</th>
+            <th>11.15-1.15</th>
+            <th>1.15-2.45</th>
+            <th>3.00-4.30</th>
+        </tr>
+        <tr>
+            <td class="day">Monday</td>
+            <td>Python</td>
+            <td>Maths</td>
+            <td class="lunch">Lunch Break</td>
+            <td>Web Development</td>
+            <td>Software Development</td>
+        </tr>
+        <tr>
+            <td class="day">Tuesday</td>
+            <td>CA</td>
+            <td>Web Development</td>
+            <td class="lunch">Lunch Break</td>
+            <td>BEEE</td>
+            <td>Python</td>
+        </tr>
+        <tr>
+            <td class="day">Wednesday</td>
+            <td>Maths</td>
+            <td>Software Development</td>
+            <td class="lunch">Lunch Break</td>
+            <td>Python</td>
+            <td>CA</td>
+        </tr>
+        <tr>
+            <td class="day">Thursday</td>
+            <td>BEEE</td>
+            <td>Python</td>
+            <td class="lunch">Lunch Break</td>
+            <td>Maths</td>
+            <td>Web Development</td>
+        </tr>
+        <tr>
+            <td class="day">Friday</td>
+            <td>Software Development</td>
+            <td>CA</td>
+            <td class="lunch">Lunch Break</td>
+            <td>Web Development</td>
+            <td>BEEE</td>
+        </tr>
+        <tr>
+            <td class="day">Saturday</td>
+            <td>Python</td>
+            <td>Maths</td>
+            <td class="lunch">Lunch Break</td>
+            <td>BEEE</td>
+            <td></td>
+        </tr>
+    </table>
+
+    <p>Designed by A.TRIBHUVAN</p>
+
+</body>
+</html>
